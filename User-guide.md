@@ -1,4 +1,3 @@
-# User guide
 Volatiles estimates stock trends, predict short-term future prices, then ranks, rates, quantifies growth and finds highly correlated pairs of stocks. All you need to do to run Volatile is to open your terminal and type
 ```ruby
 python volatile.py
