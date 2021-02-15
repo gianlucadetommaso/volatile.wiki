@@ -9,5 +9,4 @@
 # [Bots description](https://github.com/gianlucadetommaso/volatile/wiki/bots-description)
 
 # [Technical section](https://github.com/gianlucadetommaso/volatile/wiki/technical-section)
-
 ## [Model description](https://github.com/gianlucadetommaso/volatile/wiki/technical-section#model-description)
