@@ -1,14 +1,14 @@
-## [Home](https://github.com/gianlucadetommaso/volatile/wiki)
+- ## [Home](https://github.com/gianlucadetommaso/volatile/wiki)
 
-## [Installation guide](https://github.com/gianlucadetommaso/volatile/wiki/installation-guide)
+- ## [Installation guide](https://github.com/gianlucadetommaso/volatile/wiki/installation-guide)
 
-## [User guide](https://github.com/gianlucadetommaso/volatile/wiki/user-guide)
+- ## [User guide](https://github.com/gianlucadetommaso/volatile/wiki/user-guide)
 
-## [Bot tournament](https://github.com/gianlucadetommaso/volatile/wiki/bot-tournament)
+- ## [Bot tournament](https://github.com/gianlucadetommaso/volatile/wiki/bot-tournament)
 
-## [Bots description](https://github.com/gianlucadetommaso/volatile/wiki/bots-description)
+- ## [Bots description](https://github.com/gianlucadetommaso/volatile/wiki/bots-description)
 
-## [Technical section](https://github.com/gianlucadetommaso/volatile/wiki/technical-section)
+- ## [Technical section](https://github.com/gianlucadetommaso/volatile/wiki/technical-section)
 #### [Model description](https://github.com/gianlucadetommaso/volatile/wiki/technical-section#model-description)
 #### [Inference](https://github.com/gianlucadetommaso/volatile/wiki/technical-section#inference)
 #### [Stock-level estimators](https://github.com/gianlucadetommaso/volatile/wiki/technical-section#stock-level-estimators)
