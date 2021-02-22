@@ -16,7 +16,7 @@ The current percentage trend growth is a real number (positive or negative) corr
 
 The match indicates the stock that, along the last year, was most strongly correlated with the one considered. This is particularly useful to formulate pair trading strategies. See the technical section for details.
 
-By default, symbols appear in the table ranked from the furthest below to the furthest above their respective trends; alternatively, you can rank according to the growth indicator, from largest to smallest, by adding the following flag to the command above: `--rank growth`.  The prediction table can be saved in the current directory as `prediction_table.csv`  using the flag `--save-table`.
+By default, symbols appear in the table ranked from the furthest below to the furthest above their respective trends; alternatively, you can rank according to growth indicator or volatility, from largest to smallest, by respectively adding the following flags to the command above: `--rank growth` and `--rank volatility`.  The prediction table can be saved in the current directory as `prediction_table.csv`  using the flag `--save-table`.
 
 In the current directory, several estimation plots will appear. `stock_estimation.png` is a visualisation of stock prices and their estimations over the last year, together with a notion of uncertainty and daily trading volume. By default, only stocks rated either above or below their trends will be plotted, ranked as in the prediction table. If, instead, you have used the flag `--rank growth`, only the top growing 100 stocks ALONG TREND will be plotted, accordingly ranked. 
 
