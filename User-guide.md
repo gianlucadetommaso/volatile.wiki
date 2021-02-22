@@ -6,7 +6,7 @@ Volatile will automatically analyse the list of stock symbols saved in `symbols_
 
 When the run is complete, a prediction table like the following will appear printed on your shell:
 
-<img width="1011" alt="Screenshot 2021-02-14 at 17 08 49" src="https://user-images.githubusercontent.com/32386694/107882167-c19d3580-6edf-11eb-81d9-fd54cfbb7d5c.png">
+<img width="1120" alt="Screenshot 2021-02-23 at 00 32 29" src="https://user-images.githubusercontent.com/32386694/108783987-47675380-7566-11eb-8098-24873274faf7.png">
 
 For each symbol, the table tells you its sector and industry, then the last available adjusted closing price, a rate, a current percentage trend growth and the strongest match. 
 
@@ -22,18 +22,18 @@ In the current directory, several estimation plots will appear. `stock_estimatio
 
 Notice how the estimation crucially attempts to reproduce the trend of a stock but not to learn its noise. The uncertainty, on the other hand, depends on the stock volatility; the smaller the volatility, the more confident we are about our estimates, the more a sudden shift from the trend will be regarded as significant. You can use this plot as a sanity check that the estimation procedure agrees with your intuition. Make sure to glance at it before any transaction.
 
-<img width="989" alt="Screenshot 2021-02-14 at 17 41 42" src="https://user-images.githubusercontent.com/32386694/107882858-90266900-6ee3-11eb-82db-5d911ecbdf6c.png">
+<img width="1236" alt="Screenshot 2021-02-23 at 00 27 11" src="https://user-images.githubusercontent.com/32386694/108783831-0ec77a00-7566-11eb-84ed-b23a8c12ba98.png">
 
 `market_estimation.png`, `sector_estimation.png` and `industry_estimation.png` are plots that help you quickly visualizing aggregate performances. Given the hierarchical relation of market, sectors, industries and stocks, estimates at each level of the hierarchy should be thought as average estimates of their sub-levels. In the plots, sectors and industries are ranked in alphabetical order. 
  
- <img width="916" alt="Screenshot 2021-02-14 at 17 10 18" src="https://user-images.githubusercontent.com/32386694/107882169-c2ce6280-6edf-11eb-9936-2f68adf0724c.png">
- 
-<img width="1326" alt="Screenshot 2021-02-14 at 17 10 30" src="https://user-images.githubusercontent.com/32386694/107882172-c3ff8f80-6edf-11eb-8fd9-ac138de79821.png">
+<img width="904" alt="Screenshot 2021-02-23 at 00 29 03" src="https://user-images.githubusercontent.com/32386694/108783789-fe170400-7565-11eb-905b-8142c8e3f79c.png">
 
-<img width="982" alt="Screenshot 2021-02-14 at 17 11 04" src="https://user-images.githubusercontent.com/32386694/107882173-c530bc80-6edf-11eb-9e85-0e786f2aa71f.png">
+<img width="1322" alt="Screenshot 2021-02-23 at 00 27 28" src="https://user-images.githubusercontent.com/32386694/108783800-02dbb800-7566-11eb-8e4d-27a59f9dd632.png">
+
+<img width="1137" alt="Screenshot 2021-02-23 at 00 27 57" src="https://user-images.githubusercontent.com/32386694/108783808-053e1200-7566-11eb-948e-c4357d602f39.png">
 
 `matches_estimation.png` shows the 99 most strongly correlated pairs of stocks. This is an interesting one to look at to discover unexpected correlations and enter pair trading strategies.
 
-<img width="984" alt="Screenshot 2021-02-14 at 17 53 53" src="https://user-images.githubusercontent.com/32386694/107883182-4fc7ea80-6ee5-11eb-9e46-dd755e4d92c9.png">
+<img width="1050" alt="Screenshot 2021-02-23 at 00 28 32" src="https://user-images.githubusercontent.com/32386694/108783859-19820f00-7566-11eb-8a34-fa755339d98b.png">
 
 If you do not want plots to be saved in the current directory, you can disable them by adding the flag `--no-plots`.
