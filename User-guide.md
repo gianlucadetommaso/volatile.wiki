@@ -38,4 +38,4 @@ Notice how the estimation crucially attempts to reproduce the trend of a stock b
 
 If you do not want plots to be saved in the current directory, you can disable them by adding the flag `--no-plots`.
 
-If you have already run Volatile before, data will be saved in the current directory as a pickle file `data.pickle`. If you want to run Volatile a second time and load data rather than download it again, you can do so via the flag `--cache`.
+If you have already run Volatile before, data will be saved in the current directory as a pickle file `data.pickle`. If you want to run Volatile a second time and load data rather than downloading it again, you can do so by using the flag `--cache`.
