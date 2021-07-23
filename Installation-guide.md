@@ -23,6 +23,4 @@ Now that you are in your virtual environment, install the dependencies:
 pip install -r requirements.txt
 ```
 
-**Important**: Volatile depends on Tensorflow, which is currently supported only up to Python 3.8, not yet Python 3.9 (see [here](https://www.tensorflow.org/install/pip)); make sure to activate the virtual environment with the right Python version.
-
 Done! You're all set to use Volatile. 
