@@ -4,6 +4,8 @@
 
 - ## [User guide](https://github.com/gianlucadetommaso/volatile/wiki/user-guide)
 
+- ## [Market exploration](https://github.com/gianlucadetommaso/volatile/wiki/market-exploration)
+
 - ## [Bot tournament](https://github.com/gianlucadetommaso/volatile/wiki/bot-tournament)
 
 - ## [Bots description](https://github.com/gianlucadetommaso/volatile/wiki/bots-description)
