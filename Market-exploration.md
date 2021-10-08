@@ -1,4 +1,4 @@
-Volatile allows for a user-guided market exploration via
+Volatile allows user-guided market exploration. Open your terminal (we indeed recommend to use the terminal for this; Google Colab may not work properly) and type
 
 ```ruby
 python exploration.py
